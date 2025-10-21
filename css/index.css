@@ -1,0 +1,402 @@
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Poppins", sans-serif;
+}
+.my-logo{
+    width:5%;
+
+}
+.my-logo img{
+    width: 100% ;}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.logo {
+    font-family: "Montserrat", sans-serif;
+}
+
+.navbar-nav .nav-item .nav-link {
+    position: relative;
+    margin-inline: 0.5rem;
+    overflow: hidden;
+}
+
+.navbar-nav .nav-item .nav-link.active::after {
+    content: "";
+    width: 80px;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0%;
+    transition: all 1s;
+
+}
+
+.navbar-nav .nav-item .nav-link::after {
+    content: "";
+    width: 80px;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: -170%;
+    transition: all 1s;
+}
+
+.navbar-nav .nav-item .nav-link:hover::after {
+    left: 0;
+}
+
+.home .imge {
+    background-image: url(../imges/bg.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+
+
+}
+
+.layer {
+    width: 50%;
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    opacity: 0.7;
+    z-index:1;
+}
+
+.lay-cont {
+    z-index:99999;
+    position: relative;
+    top: 40%;
+    left: 0;
+    bottom: 0;
+    
+}
+
+.lay-cont h1 {
+    font-size: 50px;
+}
+
+.lay-cont span {
+    letter-spacing: 8px;
+    font-size: 40px;
+}
+
+.tybd {
+    font-family: "Montserrat", sans-serif;
+}
+
+
+h1 {
+    font-family: "Montserrat", sans-serif;
+}
+
+.gg {
+    width: 90%;
+    position: relative;
+    left: 30%;
+    z-index: 99999;
+}
+
+.gg::before {
+    content: "";
+    width: 70%;
+    height: 100%;
+    background-image: url(../imges/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 40%;
+    left: -10%;
+    z-index: -1;
+}
+
+p{
+color: #9ea09f;
+}
+.gg img {
+    width: 70%;
+}
+
+.btn:hover {
+    color: rgb(0, 0, 0);
+    background-color: #ffffff;
+}
+
+.btn {
+    background-color: rgb(0, 0, 0);
+    color: #ffffff;
+    border: 1px rgb(87, 87, 87) solid;
+    transition: 0.5s;
+    font-family: Poppins, sans-serif;
+}
+
+.contact-bt {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+}
+
+.contact-bt:hover {
+    background-color: #c5c3c3;
+    color: #ffffff;
+}
+
+
+
+
+.service h3 {
+    z-index: 666;
+}
+
+.service h3::after {
+    content: "";
+    width: 10%;
+    height: 30px;
+    background-image: url(../imges/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 30%;
+    left: 45%;
+    z-index: 1;
+}
+
+.service {
+    background: #f7f7f7;
+}
+
+.ic i {
+    transition: all 0.5s;
+}
+
+.fa-solid {
+    background-color: rgb(231, 231, 231);
+}
+
+.ic:hover .fa-solid {
+    background-color: black;
+    color: aliceblue;
+}
+
+.work h3::before {
+    content: "";
+    width: 15%;
+    height: 30px;
+    background-image: url(../imges/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 25%;
+    left: 43%;
+    z-index: -1;
+}
+
+
+.work .nav-link {
+    position: relative;
+    background-color: #ffffff;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+.work .nav-link.active::before {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background: #111;
+    position: absolute;
+    left: 0px;
+    bottom: 1px;
+    -webkit-transition: all 0.4s;
+    transition: all 0.5s;
+    z-index: 1;
+
+}
+
+
+.work .nav-link::before {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background: #111;
+    position: absolute;
+    left: -50px;
+    bottom: 1px;
+    -webkit-transition: all 0.4s;
+    transition: all 0.5s;
+    z-index: -1;
+
+}
+
+.work .nav-link:hover::before {
+    left: 0px;
+    transition: all 0.5s;
+
+}
+
+.item-overlay {
+    position: absolute;
+    width: 100%;
+    top: 3%;
+    border: 5px rgb(182, 180, 180) solid;
+    left: 0px;
+    right: 5px;
+    bottom: 0px;
+    background: rgba(248, 248, 248, 0.95);
+    opacity: 0;
+    transition: all 0.5s;
+    z-index: 2;
+
+}
+
+.item-img .icons {
+    position: absolute;
+    top: 50px;
+    left: 40%;
+    bottom: 0;
+    transition: 0.5s;
+}
+
+.item-img:hover .item-overlay .icons {
+    top: 30px;
+}
+
+.item-img:hover .item-overlay {
+    top: 0;
+    opacity: 0.99;
+}
+
+.v-middle {
+    position: absolute;
+    width: 100%;
+    top: 30%;
+    left: 0;
+    transform: translate(0%, 50%);
+}
+
+.carousel-indicators [data-bs-target] {
+    box-sizing: content-box;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 3px;
+    margin-left: 3px;
+    text-indent: -999px;
+    cursor: pointer;
+    background-color: #869791;
+
+
+}
+
+.carousel-inner .text-1 h2::after {
+    content: "";
+    width: 15%;
+    height: 30px;
+    background-image: url(../imges/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 25%;
+    left: 43%;
+    z-index:1;
+}
+
+.slider {
+    background-color: rgb(236, 236, 236);
+}
+
+.card:hover .lay-card {
+    top: -10%;
+    bottom: 30%;
+    transform: rotatey(360deg);
+    z-index:2;
+}
+
+.card {
+    overflow: hidden;
+}
+
+.card img {
+    transition: all 0.5s;
+}
+
+.card:hover img {
+    transform: scale(1.2);
+    
+
+}
+
+.card .lay-card {
+    top: 0%;
+    height: 90%;
+    opacity: 0;
+    background-color: #f3f3f3;
+    transition: all 0.5s;
+}
+
+.card:hover .lay-card  {
+    opacity: 0.9;
+}
+
+.card .lay-card .icons {
+    position: absolute;
+    top: 50%;
+    left: 30%;
+}
+
+.card .lay-card i {
+    background-color: #000000;
+    color: #f3f3f3;
+    transition: all 0.5s;
+}
+
+.card .lay-card i:hover {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border: #111 solid 1px;
+}
+.back-color{
+    background-color: #fafafa;
+}
+.team h3::before{
+    content: "";
+    width: 15%;
+    height: 30px;
+    background-image: url(../imges/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 25%;
+    left: 43%;
+    z-index: 1;
+}
+.contact .ic-contact i{
+    transition: 0.5s;
+}
+.contact .ic-contact i:hover{
+    background-color: #000000;
+    color: #ffffff;
+
+}
+.contact .h3::before{
+    content: "";
+    width: 15%;
+    height: 30px;
+    background-image: url(../imges/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 25%;
+    left: 43%;
+    z-index: -1;
+}
+.mb-1 .lap{
+    background-color: #bebebe;
+}
+
